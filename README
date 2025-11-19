@@ -1,6 +1,6 @@
 🛒✨ Carrinho de Compras
 Projeto desenvolvido na Formação Mobile – Nivelamento (Alura + Santander)
-<p align="center"> <img src="https://img.shields.io/badge/Projeto-Carrinho%20de%20Compras-blue?style=for-the-badge"/> <img src="https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge"/> <img src="https://img.shields.io/badge/Linguagem-JavaScript-yellow?style=for-the-badge"/> </p>
+
 📱 Sobre o Projeto
 
 Este projeto foi criado durante a formação Mobile – Nivelamento, oferecida pelo Banco Santander em parceria com a Alura.
@@ -35,4 +35,5 @@ Tecnologia	Ícone
 HTML5	🌐
 CSS3	🎨
 JavaScript	⚡
+
 DOM	🧭
