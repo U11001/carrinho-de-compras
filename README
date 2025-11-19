@@ -1,0 +1,38 @@
+🛒✨ Carrinho de Compras
+Projeto desenvolvido na Formação Mobile – Nivelamento (Alura + Santander)
+<p align="center"> <img src="https://img.shields.io/badge/Projeto-Carrinho%20de%20Compras-blue?style=for-the-badge"/> <img src="https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge"/> <img src="https://img.shields.io/badge/Linguagem-JavaScript-yellow?style=for-the-badge"/> </p>
+📱 Sobre o Projeto
+
+Este projeto foi criado durante a formação Mobile – Nivelamento, oferecida pelo Banco Santander em parceria com a Alura.
+
+O objetivo é reforçar conceitos de lógica de programação através da implementação de um carrinho de compras funcional, manipulando valores, produtos e totalização em tempo real.
+
+🔧 Funcionalidades
+
+✔️ Selecionar produto
+✔️ Inserir quantidade
+✔️ Adicionar ao carrinho
+✔️ Calcular automaticamente o total
+✔️ Listar itens adicionados
+✔️ Limpar carrinho e zerar total
+
+🧠 Conceitos praticados
+
+🧩 Variáveis e operações matemáticas
+
+🔤 Manipulação de strings (split, concatenação, formatação)
+
+🔄 Estruturas de função
+
+🖥️ Manipulação de DOM (innerHTML, textContent, getElementById)
+
+📦 Organização de código
+
+🎯 Pensamento lógico aplicado ao desenvolvimento mobile
+
+🛠️ Tecnologias utilizadas
+Tecnologia	Ícone
+HTML5	🌐
+CSS3	🎨
+JavaScript	⚡
+DOM	🧭
